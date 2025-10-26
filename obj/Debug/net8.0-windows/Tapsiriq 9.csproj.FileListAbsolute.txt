@@ -1,0 +1,17 @@
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq_9.Form1.resources
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq_9.Properties.Resources.resources
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.csproj.GenerateResource.cache
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.AssemblyInfoInputs.cache
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.AssemblyInfo.cs
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.csproj.CoreCompileInputs.cache
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\bin\Debug\net8.0-windows\Tapsiriq 9.exe
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\bin\Debug\net8.0-windows\Tapsiriq 9.deps.json
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\bin\Debug\net8.0-windows\Tapsiriq 9.runtimeconfig.json
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\bin\Debug\net8.0-windows\Tapsiriq 9.dll
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\bin\Debug\net8.0-windows\Tapsiriq 9.pdb
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.dll
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\refint\Tapsiriq 9.dll
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.pdb
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\Tapsiriq 9.genruntimeconfig.cache
+C:\projects\c#\New folder\Tapsiriq 9\Tapsiriq 9\obj\Debug\net8.0-windows\ref\Tapsiriq 9.dll
